@@ -5,6 +5,18 @@ defaults:
       path: "" # すべてのファイルを対象にする
     values:
       layout: "default"
+  - scope:
+      path: "AGENTS.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "google98af2e408451d0bc.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "**/SKILL.md"
+    values:
+      sitemap: false
 
 plugins:
   - jekyll-sitemap
