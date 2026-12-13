@@ -15,3 +15,5 @@
 - [子供の成長と健康に関する仮説](./gemini-conversation-2026-11-23-13-48-56.md)
 - [自己探求と生存感覚](./gemini-conversation-2026-11-23-13-49-08.md)
 - [会話からIQを推定できるか](./gemini-conversation-2026-11-23-13-49-20.md)
+- [身体状態・活動負荷・休息の観測](./gemini-conversation-2026-11-26-08-33-11.md)
+- [家族との境界と時間の約束](./gemini-conversation-2026-11-26-15-34-47.md)
