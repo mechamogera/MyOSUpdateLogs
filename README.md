@@ -84,7 +84,7 @@
 - [学び方と知識との距離](./gemini-conversation-2026-11-26-15-35-59.md) —— 書籍・発表との距離感と関心を通じた学びを考える
 - [職場の摩擦とAIによる翻訳](./gemini-conversation-2026-11-26-15-36-22.md) —— 技術的な価値の説明と仕事上の摩擦を振り返る
 
-過去のRawログは[Icebox](./icebox.md)に一覧化しています。Rawファイルのパスは維持しています。
+過去のRawログは[Icebox](./icebox.md)に一覧化しています。本人が選んだ[過去のChatGPT会話](./icebox.md#past-chatgpt-conversations)も、会話作成日と登録日を分けて掲載しています。
 
 料理でのAIとの対話は[料理のRaw Logs（7件）](./gemini-conversation-2026-12-13-cooking.md)にまとめています。
 
