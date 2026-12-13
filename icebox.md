@@ -21,7 +21,10 @@
 ## 過去のChatGPT会話
 {: #past-chatgpt-conversations }
 
-2026-12-13登録。本人が選んだ過去の会話から作成した公開用Rawです。日付はエクスポートの会話作成日です。
+2026-12-13登録。本人が選んだ過去の会話から作成した公開用Rawです。日付はエクスポートの会話作成日です。「全発言収録」は書き出しに含まれる全発言、「抜粋」は指定した発言のみを収録した記録です。
 
-- 2026-03-06 [Qiita記事の批評とAIによる問いの展開](./chatgpt-conversation-2026-03-06-article-critique-public.md) —— 自己認識に関する公開記事を起点に、批評やAIとの対話の進め方を尋ねた記録
-- 2026-03-06 [AIの応答が変わることを「成長」と呼べるか](./chatgpt-conversation-2026-03-06-ai-growth-public.md) —— Geminiの回答をChatGPTに提示し、AIの変化と対話中の文脈について検討した記録
+- 2026-03-06 **全発言収録** [Qiita記事の批評とAIによる問いの展開](./chatgpt-conversation-2026-03-06-article-critique-public.md) —— 自己認識に関する公開記事を起点に、批評やAIとの対話の進め方を尋ねた記録
+- 2026-03-06 **全発言収録** [AIの応答が変わることを「成長」と呼べるか](./chatgpt-conversation-2026-03-06-ai-growth-public.md) —— Geminiの回答をChatGPTに提示し、AIの変化と対話中の文脈について検討した記録
+- 2026-04-07 **抜粋** [レイヤー理論の形成とAIによる再整理](./chatgpt-conversation-2026-04-07-os-theory-excerpts-public.md) —— 発言37〜48、75〜92、127〜134（38件）。理論案の形成、別のAIからの指摘、本人の理解とのずれ
+- 2026-11-19 **抜粋** [個人OSの理論化と直感・実感の区別](./chatgpt-conversation-2026-11-19-my-os-log-method-excerpts-public.md) —— 発言3〜14（12件）。本人による実感の定義の補足と、実践による検証との区別
+- 2026-11-21 **抜粋** [共有リンクの確認と質問の進め方](./chatgpt-conversation-2026-11-21-cross-ai-link-review-excerpts-public.md) —— 発言1〜2、23〜24（4件）。資料を取得できなかった応答と、質問が続くことへの本人の指摘
