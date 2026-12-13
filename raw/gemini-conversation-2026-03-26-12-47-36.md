@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-03-26-12-47-36.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-03-26-12-47-36.md
+---
 # ニーチェ、神話構造と私の守破離
 
 Exported on: 2026/3/26 12:47:36

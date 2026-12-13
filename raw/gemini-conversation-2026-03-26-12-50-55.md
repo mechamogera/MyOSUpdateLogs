@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-03-26-12-50-55.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-03-26-12-50-55.md
+---
 # 心身の変化と自己理解
 Exported on: 2026/3/26 12:50:55
 

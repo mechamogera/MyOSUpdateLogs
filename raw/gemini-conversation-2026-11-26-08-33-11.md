@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-11-26-08-33-11.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-11-26-08-33-11.md
+---
 # gemini-conversation
 Exported on: [エクスポート日時を匿名化]
 

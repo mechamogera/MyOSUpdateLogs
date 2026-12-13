@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-12-13-11-18-12-public.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-12-13-11-18-12-public.md
+---
 # 極限状態の人間行動への関心と「リアル」の手触り
 Exported on: 2026/12/13 11:18:12
 

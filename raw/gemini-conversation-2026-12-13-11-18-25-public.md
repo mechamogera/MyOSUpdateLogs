@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-12-13-11-18-25-public.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-12-13-11-18-25-public.md
+---
 # ニーチェと仏教から受け取った言葉を、自分の言葉で捉え直す
 Exported on: 2026/12/13 11:18:25
 

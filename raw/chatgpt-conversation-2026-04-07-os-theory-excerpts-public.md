@@ -1,4 +1,5 @@
 ---
+permalink: /chatgpt-conversation-2026-04-07-os-theory-excerpts-public.html
 title: "レイヤー理論の形成とAIによる再整理（抜粋）"
 ---
 

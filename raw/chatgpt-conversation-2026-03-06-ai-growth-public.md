@@ -1,4 +1,5 @@
 ---
+permalink: /chatgpt-conversation-2026-03-06-ai-growth-public.html
 title: "AIの応答が変わることを「成長」と呼べるか"
 ---
 

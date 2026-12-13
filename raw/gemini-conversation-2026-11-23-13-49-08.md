@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-11-23-13-49-08.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-11-23-13-49-08.md
+---
 # gemini-conversation
 Exported on: 2026/11/23 13:49:08
 

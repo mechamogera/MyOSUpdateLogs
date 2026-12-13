@@ -1,4 +1,5 @@
 ---
+permalink: /chatgpt-conversation-2026-11-19-my-os-log-method-excerpts-public.html
 title: "個人OSの理論化と直感・実感の区別（抜粋）"
 ---
 

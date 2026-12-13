@@ -1,0 +1,25 @@
+{%- comment -%}
+  Preserve the original Markdown served by GitHub Pages for Raw files that
+  previously had no front matter. These compatibility URLs stay out of the sitemap.
+{%- endcomment -%}
+{%- assign old_extension = page.redirect.from | split: "." | last -%}
+{%- assign target_url = page.redirect.to | remove_first: site.url | remove_first: site.baseurl | url_decode -%}
+{%- assign target = site.pages | where: "url", target_url | first -%}
+{%- if old_extension == "md" and target.legacy_markdown -%}
+  {%- capture source -%}{% include_relative {{ target.path }} %}{%- endcapture -%}
+  {%- capture boundary %}
+---
+{% endcapture -%}
+  {%- assign front_matter = source | split: boundary | first | append: boundary -%}
+  {{- source | remove_first: front_matter -}}
+{%- else -%}
+<!DOCTYPE html>
+<html lang="en">
+  <meta charset="utf-8">
+  <title>Redirecting</title>
+  <link rel="canonical" href="{{ page.redirect.to | xml_escape }}">
+  <meta http-equiv="refresh" content="0; url={{ page.redirect.to | xml_escape }}">
+  <meta name="robots" content="noindex">
+  <a href="{{ page.redirect.to | xml_escape }}">Continue</a>
+</html>
+{%- endif -%}

@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-12-13-cooking.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-12-13-cooking.md
+---
 # AIと料理する会話ログ（Raw Logs）
 
 [公開向け編集注：提供されたGeminiの会話書き出し7件から作成した公開用の派生記録です。各節の時刻は書き出し時刻で、発言や調理の時刻を示すものではありません。本人（You）とGeminiの発言を掲載順に収録し、一般化した箇所は各節の編集注で示します。]

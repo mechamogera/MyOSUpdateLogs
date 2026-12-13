@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-03-28-06-19-36.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-03-28-06-19-36.md
+---
 # 好きなものの解像度
 Exported on: 2026/3/29 6:19:36
 

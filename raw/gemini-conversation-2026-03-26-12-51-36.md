@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-03-26-12-51-36.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-03-26-12-51-36.md
+---
 # 子供の成長と守破離
 Exported on: 2026/3/26 12:51:36
 

@@ -10,11 +10,11 @@ date: 2026-11-26
 - **作成日：** 2026-11-26
 - **対象：** 2026-11-26に作成されたGeminiとの5つの会話ログ
 - **関連するRawログ：**
-  - [家族との境界と時間の約束](./gemini-conversation-2026-11-26-15-34-47.md)
-  - [思考の整理学とログ運用](./gemini-conversation-2026-11-26-15-35-30.md)
-  - [AIの使い分けと直観](./gemini-conversation-2026-11-26-15-35-46.md)
-  - [学び方と知識との距離](./gemini-conversation-2026-11-26-15-35-59.md)
-  - [職場での摩擦とAIによる翻訳](./gemini-conversation-2026-11-26-15-36-22.md)
+  - [家族との境界と時間の約束](./raw/gemini-conversation-2026-11-26-15-34-47.md)
+  - [思考の整理学とログ運用](./raw/gemini-conversation-2026-11-26-15-35-30.md)
+  - [AIの使い分けと直観](./raw/gemini-conversation-2026-11-26-15-35-46.md)
+  - [学び方と知識との距離](./raw/gemini-conversation-2026-11-26-15-35-59.md)
+  - [職場での摩擦とAIによる翻訳](./raw/gemini-conversation-2026-11-26-15-36-22.md)
 
 ## 1. 概要
 

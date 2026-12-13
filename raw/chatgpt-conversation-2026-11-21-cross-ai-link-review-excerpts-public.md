@@ -1,4 +1,5 @@
 ---
+permalink: /chatgpt-conversation-2026-11-21-cross-ai-link-review-excerpts-public.html
 title: "共有リンクの確認と質問の進め方（抜粋）"
 ---
 

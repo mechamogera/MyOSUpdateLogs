@@ -20,3 +20,7 @@ defaults:
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
+
+redirect_from:
+  json: false

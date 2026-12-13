@@ -1,3 +1,8 @@
+---
+permalink: /gemini-conversation-2026-03-26-15-00-20.html
+legacy_markdown: true
+redirect_from: /gemini-conversation-2026-03-26-15-00-20.md
+---
 # 私の悟りと解脱
 Exported on: 2026/3/26 15:00:20
 

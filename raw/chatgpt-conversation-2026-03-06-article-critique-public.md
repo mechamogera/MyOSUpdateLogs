@@ -1,4 +1,5 @@
 ---
+permalink: /chatgpt-conversation-2026-03-06-article-critique-public.html
 title: "Qiita記事の批評とAIによる問いの展開"
 ---
 
