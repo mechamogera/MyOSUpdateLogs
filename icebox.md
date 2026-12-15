@@ -28,3 +28,13 @@
 - 2026-04-07 **抜粋** [レイヤー理論の形成とAIによる再整理](./raw/chatgpt-conversation-2026-04-07-os-theory-excerpts-public.md) —— 発言37〜48、75〜92、127〜134（38件）。理論案の形成、別のAIからの指摘、本人の理解とのずれ
 - 2026-11-19 **抜粋** [個人OSの理論化と直感・実感の区別](./raw/chatgpt-conversation-2026-11-19-my-os-log-method-excerpts-public.md) —— 発言3〜14（12件）。本人による実感の定義の補足と、実践による検証との区別
 - 2026-11-21 **抜粋** [共有リンクの確認と質問の進め方](./raw/chatgpt-conversation-2026-11-21-cross-ai-link-review-excerpts-public.md) —— 発言1〜2、23〜24（4件）。資料を取得できなかった応答と、質問が続くことへの本人の指摘
+
+### 2026-12-16 書き出し・登録分
+
+以下の5件はすべて部分抜粋。日付は会話作成日。各Rawの最終更新日時から最終発言日は特定できない。番号は元の書き出しに対応する。
+
+- 2025-12-05 **抜粋** [Jenkins シェーダーコンパイル遅延](./raw/chatgpt-conversation-2025-12-05-jenkins-excerpts-public.md) —— 発言1、7、8、9、10、21、29、36、50、51、52、53
+- 2025-12-22 **抜粋** [DLSS挙動の不一致](./raw/chatgpt-conversation-2025-12-22-dlss-excerpts-public.md) —— 発言1、25、26、27、29、30、31、35、37、40、41、42、45、46
+- 2026-03-07 **抜粋** [記事評価とAI活用](./raw/chatgpt-conversation-2026-03-07-article-ai-excerpts-public.md) —— 発言1、2、3、4、5、6、34、35、36
+- 2026-03-16 **抜粋** [非線形的成長の理解](./raw/chatgpt-conversation-2026-03-16-nonlinear-growth-excerpts-public.md) —— 発言1、3、100、101、102、103、117、118、119、120
+- 2026-12-13 **抜粋** [Updateが生まれる時期](./raw/chatgpt-conversation-2026-12-13-update-timing-excerpts-public.md) —— 発言1、2、37、38、93、94、95、96、99、100
