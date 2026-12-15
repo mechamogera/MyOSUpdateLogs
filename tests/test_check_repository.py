@@ -1,0 +1,107 @@
+"""Run with python3 -B -m unittest discover -s tests -v."""
+from pathlib import Path
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+BASE = Path(__file__).resolve().parents[1]
+SECRET = "DO_NOT_PRINT_FIXTURE_BODY"
+
+
+class CheckRepository(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
+        self.env.update(GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1")
+        self.git("init", "-q")
+        (self.root / "raw").mkdir()
+        (self.root / "scripts").mkdir()
+        self.script = "scripts/check_repository.py"
+        shutil.copyfile(BASE / self.script, self.root / self.script)
+        self.write("README.md", "### 3. アップデートログ (Update Logs)\n" + self.link(0))
+        self.write("icebox.md", "")
+        self.raw(0)
+
+    def git(self, *args):
+        subprocess.run(["git", *args], cwd=self.root, env=self.env, check=True)
+
+    def write(self, path, data):
+        (self.root / path).write_text(data, encoding="utf-8")
+
+    def raw(self, i):
+        self.write(f"raw/{i}.md", f"---\npermalink: /{i}.html\n---\n{SECRET}")
+
+    def link(self, i):
+        return f"- [record](./raw/{i}.md)\n"
+
+    def check(self, code, *args):
+        result = subprocess.run([sys.executable, "-B", self.script, *args],
+                                cwd=self.root, env=self.env, text=True,
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        self.assertNotIn(SECRET, result.stdout)
+        self.assertEqual(result.returncode, code, result.stdout)
+        self.assertIn("[MANUAL]", result.stdout)
+        return result.stdout
+
+    def test_read_only_and_candidate(self):
+        self.git("add", "README.md")
+        def snapshot():
+            return {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
+        before = snapshot()
+        self.assertIn("[PASS]", self.check(0, "--candidate", "README.md"))
+        self.assertEqual(before, snapshot())
+
+    def test_collection_outside_latest(self):
+        for i in range(1, 9):
+            self.raw(i)
+        latest = "### 3. アップデートログ\n" + "".join(self.link(i) for i in range(8))
+        self.write("README.md", latest + "\n料理7件 " + self.link(8)[2:])
+        self.assertIn("Latest: 8/8, other README links: 1", self.check(0))
+        self.write("README.md", latest + self.link(8))
+        self.assertIn("oversized", self.check(1))
+
+    def test_index_errors(self):
+        self.raw(1)
+        self.write("icebox.md", self.link(0) + self.link(2) * 2)
+        out = self.check(1)
+        for label in ("overlap", "Duplicate index", "Missing Raw", "Unindexed"):
+            self.assertIn(label, out)
+
+    def test_front_matter_only(self):
+        self.write("raw/0.md", f"---\ntitle: {SECRET}\n---\npermalink: /0.html")
+        self.assertIn("invalid permalink", self.check(1))
+
+    def test_duplicate_url_redacted(self):
+        for i in (0, 1):
+            self.write(f"raw/{i}.md", f"---\npermalink: /{SECRET}\n---\n")
+        self.assertIn("Duplicate permalink", self.check(1))
+
+    def test_candidate_mismatch_and_private_file(self):
+        self.write("audit report.txt", SECRET)
+        self.git("add", "audit report.txt")
+        self.write("audit report.txt", SECRET * 2)
+        out = self.check(1, "--candidate", "README.md")
+        for label in ("private material", "Unexpected path", "differs in worktree",
+                      "missing from stage", "Unexpected staged"):
+            self.assertIn(label, out)
+
+    def test_unsupported_heading(self):
+        self.write("README.md", SECRET)
+        self.assertIn("Incomplete", self.check(2))
+
+    def test_symlink_refused(self):
+        (self.root / "raw/link.md").symlink_to("0.md")
+        self.check(2)
+
+    def test_pages_config(self):
+        config = (BASE / "_config.yml").read_text(encoding="utf-8")
+        self.assertIn("\nexclude:\n  - scripts\n  - tests\n", config)
+
+
+if __name__ == "__main__":
+    unittest.main()

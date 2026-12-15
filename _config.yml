@@ -24,3 +24,8 @@ plugins:
 
 redirect_from:
   json: false
+
+# Local checks and fixtures must stay out of the generated site.
+exclude:
+  - scripts
+  - tests
