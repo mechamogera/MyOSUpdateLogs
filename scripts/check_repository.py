@@ -16,7 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 PRIVATE = re.compile(
     r"private|archive|audit|original|secret|credential|password|token|"
     r"\.env(?:\.|$)|非公開|原本|監査|未加工|未サニタイズ|秘密", re.I)
-TOOLS = {"scripts/check_repository.py", "tests/test_check_repository.py"}
+TOOLS = {
+    "scripts/check_repository.py",
+    "tests/test_check_repository.py",
+    ".agents/skills/myos-update/SKILL.md",
+}
 LINK = re.compile(r"\]\((?:\./)?(raw/[^)#?\s]+\.md)(?:[?#][^)]*)?\)")
 
 

@@ -90,6 +90,22 @@ class CheckRepository(unittest.TestCase):
                       "missing from stage", "Unexpected staged"):
             self.assertIn(label, out)
 
+    def test_only_myos_skill_allowed(self):
+        skill = ".agents/skills/myos-update/SKILL.md"
+        (self.root / skill).parent.mkdir(parents=True)
+        self.write(skill, SECRET)
+        self.git("add", skill)
+        self.assertIn("[PASS]", self.check(0, "--candidate", skill))
+
+        for path in (".agents/notes.md", ".agents/skills/myos-update/notes.md",
+                     ".agents/skills/other/SKILL.md"):
+            with self.subTest(path=path):
+                (self.root / path).parent.mkdir(parents=True, exist_ok=True)
+                self.write(path, SECRET)
+                out = self.check(1, "--candidate", skill)
+                self.assertIn("Unexpected path or format: 1", out)
+                (self.root / path).unlink()
+
     def test_unsupported_heading(self):
         self.write("README.md", SECRET)
         self.assertIn("Incomplete", self.check(2))
