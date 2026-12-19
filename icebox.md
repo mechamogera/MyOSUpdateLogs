@@ -17,6 +17,13 @@
 - [会話からIQを推定できるか](./raw/gemini-conversation-2026-11-23-13-49-20.md)
 - [身体状態・活動負荷・休息の観測](./raw/gemini-conversation-2026-11-26-08-33-11.md)
 - [家族との境界と時間の約束](./raw/gemini-conversation-2026-11-26-15-34-47.md)
+- [職場の摩擦とAIによる翻訳](./raw/gemini-conversation-2026-11-26-15-36-22.md) —— 技術的な価値の説明と仕事上の摩擦を振り返る
+- [学び方と知識との距離](./raw/gemini-conversation-2026-11-26-15-35-59.md) —— 書籍・発表との距離感と関心を通じた学びを考える
+- [AIの使い分けと直観](./raw/gemini-conversation-2026-11-26-15-35-46.md) —— AIへの信頼、検証、直観への影響を振り返る
+- [思考の整理学とログの運用](./raw/gemini-conversation-2026-11-26-15-35-30.md) —— 忘却、記録の保管、公開前確認の運用を検討
+- [ログ評価と医学的注意](./raw/chatgpt-conversation-2026-11-27-log-review.md) —— 体調の観測とAIによる因果の推測を区別し、記録の運用を検討する
+- [対人行動と好奇心の観測](./raw/gemini-conversation-2026-12-01-11-46-58.md) —— 対人行動や好奇心について、自分の経験から仮説を考える
+- [極限状態の人間行動への関心と「リアル」の手触り](./raw/gemini-conversation-2026-12-13-11-18-12-public.md) —— 作品や体験を振り返り、何に現実味を感じるかをGeminiと考える
 
 ## 過去のChatGPT会話
 {: #past-chatgpt-conversations }
