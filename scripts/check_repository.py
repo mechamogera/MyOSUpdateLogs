@@ -17,6 +17,8 @@ PRIVATE = re.compile(
     r"private|archive|audit|original|secret|credential|password|token|"
     r"\.env(?:\.|$)|非公開|原本|監査|未加工|未サニタイズ|秘密", re.I)
 TOOLS = {
+    "assets/js/search.js",
+    "search.json",
     "scripts/check_repository.py",
     "tests/test_check_repository.py",
     ".agents/skills/myos-update/SKILL.md",

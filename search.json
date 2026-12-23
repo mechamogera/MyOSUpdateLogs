@@ -1,0 +1,77 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign theories = "personal-os-theory.md personal-os-debugging.md layer-theory.md layer-theory-explanation.md layer-theory-and-shuhari.md" | split: " " -%}
+{%- assign first = true -%}
+[
+{%- for article in site.pages -%}
+  {%- assign path = article.path | split: "/" -%}
+  {%- assign name = path | last -%}
+  {%- assign ext = name | slice: -3, 3 -%}
+  {%- assign prefix = name | split: "-" | first -%}
+  {%- unless ext == ".md" -%}{%- continue -%}{%- endunless -%}
+  {%- assign kind = "" -%}
+  {%- if path.size == 2 and path.first == "raw" and article.permalink -%}
+    {%- assign kind = "Raw" -%}
+  {%- elsif path.size == 1 -%}
+    {%- if theories contains name -%}
+      {%- assign kind = "理論" -%}
+    {%- elsif prefix == "insight" -%}
+      {%- assign kind = "Insight" -%}
+    {%- elsif prefix == "update" -%}
+      {%- assign kind = "Update" -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if kind == "" or article.search == false or article.published == false -%}{%- continue -%}{%- endif -%}
+
+  {%- comment -%}Depending on render order, Page.content can already be HTML.
+  Reject pages with unsupported markup before extracting text. Never serialize
+  the source, attributes, or page data. Only ordinary Markdown output is expected.
+  {%- endcomment -%}
+  {%- assign html = article.content -%}
+  {%- unless html contains "<h1 " or html contains "<h1>" -%}
+    {%- assign html = html | markdownify -%}
+  {%- endunless -%}
+  {%- assign allowed = "p h1 h2 h3 h4 h5 h6 a img strong em del ul ol li hr br pre code div span table thead tbody tfoot th td tr blockquote sup sub image_0 image_1" | split: " " -%}
+  {%- assign safe = true -%}
+  {%- assign tags = html | downcase | split: "<" -%}
+  {%- for part in tags offset:1 -%}
+    {%- comment -%}Reject ambiguous tag boundaries (e.g. > in a quoted attribute).{%- endcomment -%}
+    {%- assign tail = part | remove_first: ">" -%}
+    {%- if tail == part or tail contains ">" -%}{%- assign safe = false -%}{%- break -%}{%- endif -%}
+    {%- assign tag = part | split: ">" | first | strip -%}
+    {%- assign element = tag | split: " " | first | remove: "/" -%}
+    {%- if element == "img" -%}{%- continue -%}{%- endif -%}
+    {%- comment -%}Allow Rouge code blocks and short syntax token classes.{%- endcomment -%}
+    {%- if tag contains 'class=' -%}
+      {%- assign token = tag | remove_first: 'span class="' | remove_first: '"' -%}
+      {%- unless tag contains 'class="language-' or tag contains 'class="highlight"' or token.size <= 3 -%}
+        {%- assign safe = false -%}{%- break -%}
+      {%- endunless -%}
+    {%- endif -%}
+    {%- assign attrs = tag | replace: 'style="text-align: left"', "" | replace: 'style="text-align: right"', "" -%}
+    {%- unless allowed contains element -%}{%- assign safe = false -%}{%- break -%}{%- endunless -%}
+    {%- if attrs contains "hidden" or attrs contains "style" or attrs contains "inert" or attrs contains "popover" or attrs contains "downloads" -%}
+      {%- assign safe = false -%}{%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- unless safe -%}{%- continue -%}{%- endunless -%}
+  {%- assign heading = html | split: "</h1>" | first | split: "<h1" | last | split: ">" | shift | join: ">" | strip_html | strip -%}
+  {%- unless html contains "</h1>" -%}{%- assign heading = name | remove: ".md" -%}{%- endunless -%}
+  {%- if name == "layer-theory.md" -%}
+    {%- assign heading = html | split: "</p>" | first | strip_html | strip -%}
+  {%- endif -%}
+  {%- assign date = "" -%}
+  {%- if article.date -%}
+    {%- assign date = article.date | date: "%Y-%m-%d" -%}
+  {%- elsif kind == "Raw" -%}
+    {%- assign pieces = name | split: "-conversation-" -%}
+    {%- assign candidate = pieces[1] | slice: 0, 10 -%}
+    {%- assign year = candidate | slice: 0, 4 | plus: 0 -%}
+    {%- if year > 0 -%}{%- assign date = candidate -%}{%- endif -%}
+  {%- endif -%}
+  {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+  {"type":{{ kind | jsonify }},"title":{{ heading | jsonify }},"date":{{ date | jsonify }},"url":{{ article.url | relative_url | jsonify }},"content":{{ html | strip_html | strip | jsonify }}}
+{%- endfor -%}
+]

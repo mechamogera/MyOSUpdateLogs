@@ -1,11 +1,13 @@
 """Run with python3 -B -m unittest discover -s tests -v."""
 from pathlib import Path
+import json
 import os
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+from urllib.parse import unquote
 
 BASE = Path(__file__).resolve().parents[1]
 SECRET = "DO_NOT_PRINT_FIXTURE_BODY"
@@ -113,6 +115,54 @@ class CheckRepository(unittest.TestCase):
     def test_symlink_refused(self):
         (self.root / "raw/link.md").symlink_to("0.md")
         self.check(2)
+
+    def test_search_files_only(self):
+        (self.root / "assets/js").mkdir(parents=True)
+        for path in ("assets/js/search.js", "search.json", "search.md"):
+            self.write(path, "")
+        self.check(0)
+        for path in ("assets/js/other.js", "assets/search.js", "other.json", "raw/search.json"):
+            with self.subTest(path=path):
+                self.write(path, SECRET)
+                self.assertIn("Unexpected path or format: 1", self.check(1))
+                (self.root / path).unlink()
+
+    @unittest.skipUnless(shutil.which("jekyll"), "Jekyll is required to render the Liquid index")
+    def test_search_index(self):
+        shutil.copyfile(BASE / "search.json", self.root / "search.json")
+        self.write("raw/0.md", "---\npermalink: /日本語.html\n---\n# 見出し\n\n公開本文")
+        self.write("insight-test.md", f"---\ndate: 2026-12-01\nnote: {SECRET}\n---\n# 発見")
+        self.write("personal-os-theory.md", "---\n---\n# 理論")
+        for path in ("AGENTS.md", "other.md", "raw/nested/item.md", "update/other.md"):
+            (self.root / path).parent.mkdir(parents=True, exist_ok=True)
+            self.write(path, f"---\n---\n{SECRET}")
+        for i, fragment in enumerate((
+            "<!-- {} -->", "<p hidden>{}</p>", "<div style='display:none'>{}</div>",
+            '<span title="> {}" hidden>masked</span>', '<span class="concealed">{}</span>',
+            "<script>{}</script>", "<template>{}</template>", "<span aria-hidden='true'>{}</span>",
+            "<div style='visibility:hidden'>{}</div>", "<noscript>{}</noscript>",
+        )):
+            self.write(f"insight-hidden-{i}.md", "---\n---\n# Test\n\n" + fragment.format(SECRET))
+        self.write("insight-excluded.md", "---\nsearch: false\n---\n" + SECRET)
+
+        def build():
+            subprocess.run(["jekyll", "build", "--baseurl", "/site"], cwd=self.root,
+                           env=self.env, capture_output=True, check=True)
+            data = (self.root / "_site/search.json").read_text(encoding="utf-8")
+            self.assertNotIn(SECRET, data)
+            return {row["type"]: row for row in json.loads(data)}
+
+        rows = build()
+        self.assertEqual(set(rows), {"Raw", "Insight", "理論"})
+        self.assertEqual(rows["Raw"]["title"], "見出し")
+        self.assertIn("公開本文", rows["Raw"]["content"])
+        self.assertEqual(unquote(rows["Raw"]["url"]), "/site/日本語.html")
+        self.assertEqual(rows["Insight"]["date"], "2026-12-01")
+        self.write("raw/1.md", "---\npermalink: /added.html\n---\n# 追加")
+        self.write("update-test.md", "---\n---\n# 変更")
+        self.assertEqual(build()["Update"]["title"], "変更")
+        data = json.loads((self.root / "_site/search.json").read_text(encoding="utf-8"))
+        self.assertEqual({row["title"] for row in data if row["type"] == "Raw"}, {"追加", "見出し"})
 
     def test_pages_config(self):
         config = (BASE / "_config.yml").read_text(encoding="utf-8")
