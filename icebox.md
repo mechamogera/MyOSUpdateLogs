@@ -24,6 +24,12 @@
 - [ログ評価と医学的注意](./raw/chatgpt-conversation-2026-11-27-log-review.md) —— 体調の観測とAIによる因果の推測を区別し、記録の運用を検討する
 - [対人行動と好奇心の観測](./raw/gemini-conversation-2026-12-01-11-46-58.md) —— 対人行動や好奇心について、自分の経験から仮説を考える
 - [極限状態の人間行動への関心と「リアル」の手触り](./raw/gemini-conversation-2026-12-13-11-18-12-public.md) —— 作品や体験を振り返り、何に現実味を感じるかをGeminiと考える
+- [ニーチェと仏教から受け取った言葉を、自分の言葉で捉え直す](./raw/gemini-conversation-2026-12-13-11-18-25-public.md) —— 読書の影響を振り返り、思想を自分の言葉で説明することや、AIとの執筆に伴う負荷を考える
+- [長いログを読み返し、公開報告を見直す](./raw/chatgpt-conversation-2026-12-15-long-logs-excerpts-public.md) —— ChatGPT・抜粋。過去の会話の収録を報告から確かめる
+- [小さな違和感から、対話を続ける理由へ](./raw/gemini-conversation-2026-12-19-12-27-54-excerpts-public.md) —— Gemini・抜粋。一区切りの後で問いが変わった経緯
+- [レンジ蒸しを試して感じた手軽さ](./raw/gemini-conversation-2026-12-19-12-25-44-excerpts-public.md) —— Gemini・抜粋。実際に作った感想と次に使いたい場面
+- [餃子の食感と、蒸し焼きの水の量](./raw/gemini-conversation-2026-12-19-12-24-30-excerpts-public.md) —— Gemini・抜粋。AIの目安と本人が試した水量を比べる
+- [ふるさと納税の上限を聞き直す](./raw/gemini-conversation-2026-12-19-12-19-32-excerpts-public.md) —— Gemini・抜粋。提示した条件を踏まえた回答を求める
 
 ## 過去のChatGPT会話
 {: #past-chatgpt-conversations }

@@ -80,14 +80,14 @@
 
 2026-12-19登録の7件は会話の抜粋です。並びは登録単位で、会話の発生順を示しません。
 
+- [鍋の具材を入れる順番と炒め物の感想](./raw/gemini-conversation-2026-12-24-15-48-54-excerpts-public.md) —— Gemini・抜粋
+- [ポタージュの分量表記とステーキのカード](./raw/claude-conversation-2026-12-22-16-25-excerpts-public.md) —— Claude・抜粋
+- [ハンバーグの水分と、次回の計量表記](./raw/claude-conversation-2026-12-21-16-34-excerpts-public.md) —— Claude・抜粋
+- [野菜とセセリを揚げる順番](./raw/claude-conversation-2026-12-20-16-00-excerpts-public.md) —— Claude・抜粋
+- [「悟り」と言ったのは誰か、問いを捉え直すのは誰か](./raw/claude-conversation-2026-12-20-07-52-excerpts-public.md) —— Claude・抜粋
+- [スペアリブの下茹でと仕上がり](./raw/claude-conversation-2026-12-19-16-29-excerpts-public.md) —— Claude・抜粋
 - [記録を始めた理由と、対話を切り上げる工夫](./raw/claude-conversation-2026-12-19-12-30-excerpts-public.md) —— Claude・抜粋。記録の動機と夜の対話についての本人の実践
 - [自己紹介から資料の添付へ、Copilotの批評を受けて](./raw/copilot-conversation-undated-introduction-excerpts-public.md) —— Copilot・抜粋。リンクの取得に関する回答と添付後の反応（会話日時不明）
-- [ふるさと納税の上限を聞き直す](./raw/gemini-conversation-2026-12-19-12-19-32-excerpts-public.md) —— Gemini・抜粋。提示した条件を踏まえた回答を求める
-- [餃子の食感と、蒸し焼きの水の量](./raw/gemini-conversation-2026-12-19-12-24-30-excerpts-public.md) —— Gemini・抜粋。AIの目安と本人が試した水量を比べる
-- [レンジ蒸しを試して感じた手軽さ](./raw/gemini-conversation-2026-12-19-12-25-44-excerpts-public.md) —— Gemini・抜粋。実際に作った感想と次に使いたい場面
-- [小さな違和感から、対話を続ける理由へ](./raw/gemini-conversation-2026-12-19-12-27-54-excerpts-public.md) —— Gemini・抜粋。一区切りの後で問いが変わった経緯
-- [長いログを読み返し、公開報告を見直す](./raw/chatgpt-conversation-2026-12-15-long-logs-excerpts-public.md) —— ChatGPT・抜粋。過去の会話の収録を報告から確かめる
-- [ニーチェと仏教から受け取った言葉を、自分の言葉で捉え直す](./raw/gemini-conversation-2026-12-13-11-18-25-public.md) —— 読書の影響を振り返り、思想を自分の言葉で説明することや、AIとの執筆に伴う負荷を考える
 
 過去のRawログは[Icebox](./icebox.md)に一覧化しています。本人が選んだ[過去のChatGPT会話](./icebox.md#past-chatgpt-conversations)も、会話作成日と登録日を分け、書き出しの全発言を収録した記録と抜粋を区別して掲載しています。
 
@@ -107,6 +107,7 @@ Rawログや外部公開資料から得られた発見や仮説を、根拠を�
 - [AIの提案をどこまで確かめられたか](./insight-2026-12-16-checking-ai-suggestions.md) —— 開発中の再試行、直感の検証案、公開作業の負担を新規の対話5件から比較する
 - [作業が終わるまでの時間と、自分が作業から離れられるまでの時間](./insight-2026-12-18-time-away-from-work.md) —— 業務改善、実機試験、AIとの対話から、待機中に離れられる条件と、続けるかどうかを選べる区切りを整理
 - [AIの返答に、こちらが伝えたことはどう使われたか](./insight-2026-12-19-what-the-reply-used.md) —— 7件の対話で、本人の報告とAIの推測がどの順番で現れたかを照合する
+- [次に使えるかどうかを、どこまで確かめたか](./insight-2026-12-24-testing-reuse.md) —— 料理のカード、AIとの問い直し、開発手順の再利用を比較する
 
 ### 5. 外部公開資料（External Sources）
 
