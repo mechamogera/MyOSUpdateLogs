@@ -78,7 +78,9 @@
 
 日常の違和感や思索をAIと対話しながら深掘りした、一次観測データのアーカイブです。
 
-2026-12-19登録の7件は会話の抜粋です。並びは登録単位で、会話の発生順を示しません。
+並びは登録単位で、会話の発生順を示しません。
+
+- [Qiita記事候補の比較から、実装の再確認と発表の構想へ](./raw/chatgpt-conversation-2026-12-25-qiita-review-excerpts-public.md) —— ChatGPT・抜粋。記事の指摘を試し、時間の使い方を考えた対話
 
 - [鍋の具材を入れる順番と炒め物の感想](./raw/gemini-conversation-2026-12-24-15-48-54-excerpts-public.md) —— Gemini・抜粋
 - [ポタージュの分量表記とステーキのカード](./raw/claude-conversation-2026-12-22-16-25-excerpts-public.md) —— Claude・抜粋
@@ -87,7 +89,6 @@
 - [「悟り」と言ったのは誰か、問いを捉え直すのは誰か](./raw/claude-conversation-2026-12-20-07-52-excerpts-public.md) —— Claude・抜粋
 - [スペアリブの下茹でと仕上がり](./raw/claude-conversation-2026-12-19-16-29-excerpts-public.md) —— Claude・抜粋
 - [記録を始めた理由と、対話を切り上げる工夫](./raw/claude-conversation-2026-12-19-12-30-excerpts-public.md) —— Claude・抜粋。記録の動機と夜の対話についての本人の実践
-- [自己紹介から資料の添付へ、Copilotの批評を受けて](./raw/copilot-conversation-undated-introduction-excerpts-public.md) —— Copilot・抜粋。リンクの取得に関する回答と添付後の反応（会話日時不明）
 
 過去のRawログは[Icebox](./icebox.md)に一覧化しています。本人が選んだ[過去のChatGPT会話](./icebox.md#past-chatgpt-conversations)も、会話作成日と登録日を分け、書き出しの全発言を収録した記録と抜粋を区別して掲載しています。
 
@@ -109,6 +110,7 @@ Rawログや外部公開資料から得られた発見や仮説を、根拠を�
 - [AIの返答に、こちらが伝えたことはどう使われたか](./insight-2026-12-19-what-the-reply-used.md) —— 7件の対話で、本人の報告とAIの推測がどの順番で現れたかを照合する
 - [次に使えるかどうかを、どこまで確かめたか](./insight-2026-12-24-testing-reuse.md) —— 料理のカード、AIとの問い直し、開発手順の再利用を比較する
 - [AI協働の五原則と協働モード ― 76事例の横断分析](./insight-2026-12-25-ai-collaboration-modes.md) —— 五原則に収まらなかった事例から、探索と問題解決の違い、対話中の目的の変化を考察する
+- [技術記事の執筆を通じたAI協働の再帰的改善](./insight-2026-12-25-writing-and-review.md) —— 4本の執筆で実装と手順を再検証し、レビューの区切りと時間の使い方を考える
 
 ### 5. 外部公開資料（External Sources）
 

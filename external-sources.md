@@ -129,3 +129,43 @@ title: 外部公開資料（External Sources）
 - **概要** 利用制限で止まる前から進捗や判断理由を記録する仕組みを作り、別のAIが記録を読めるかを双方向で試した。突然の中断からの復旧は未検証。
 - **資料間の対応** IFC対応の経緯は3記事で重なる。後続のスキル試験と引き継ぎ試験はそれぞれの検証対象を区別する。
 - **関連Insight** [次に使えるかどうかを、どこまで確かめたか](./insight-2026-12-24-testing-reuse.md)
+
+## Unreal Engine + DatasmithでBIM属性が取得できない原因をXML解析から突き止めた
+
+- **資料種別** Qiita記事（本人の技術検証と振り返り）
+- **公開日** 2026-12-25（日本時間）
+- **登録日** 2026-12-25
+- **参照先** [Qiita記事](https://qiita.com/mechamogera/items/c1722e543a325b8ebd26)
+- **概要** XMLと実行時の階層を照合。記事用の試験で、有効でも中身が空のデータに出会うと親まで探さない制約を確認した。公開後のソース調査で、今回の経路で生成後に変更していないUserDataには内部キーが入るため、空データ対策の追加は不要と判断した。
+- **資料間の対応** 属性取得の修正は次の競合解消記事にも登場する。以前のIFC記事で扱ったXML出力の調査と同一視しない。 [執筆時のRaw](./raw/chatgpt-conversation-2026-12-25-qiita-review-excerpts-public.md)と重ねて数えない。
+- **関連Insight** [技術記事の執筆を通じたAI協働の再帰的改善](./insight-2026-12-25-writing-and-review.md)
+
+## AIを活用したUnreal Engineのバイナリコンフリクト解消 ― Blueprintの変更を意味レベルで再適用する
+
+- **資料種別** Qiita記事（本人の技術検証と振り返り）
+- **公開日** 2026-12-25（日本時間）
+- **登録日** 2026-12-25
+- **参照先** [Qiita記事](https://qiita.com/mechamogera/items/2edcea2ad27bfd9f4d3a)
+- **概要** 変更をノード単位で再適用。記事のレビューを受けて、読み込み状態が混在する場合などの手順を検証し、スキルを修正した。
+- **資料間の対応** 前の記事の修正を引き継ぐ作業。手順の保存と次の案件での効果は分ける。 [執筆時のRaw](./raw/chatgpt-conversation-2026-12-25-qiita-review-excerpts-public.md)と重ねて数えない。
+- **関連Insight** [技術記事の執筆を通じたAI協働の再帰的改善](./insight-2026-12-25-writing-and-review.md)
+
+## AI向けスキルの同期を自動化する ― 自動検出とマニフェストによる削除管理
+
+- **資料種別** Qiita記事（本人の技術検証と振り返り）
+- **公開日** 2026-12-25（日本時間）
+- **登録日** 2026-12-25
+- **参照先** [Qiita記事](https://qiita.com/mechamogera/items/d26c78d5b9c99551ea92)
+- **概要** 固定の一覧を自動検出に変更。5往復のレビューと試験で、部分同期の問題と、再現しなかった削除の懸念を区別した。
+- **資料間の対応** 前の記事の手順保存に対し、こちらは手順を届ける仕組みを扱う。既登録のAI間引き継ぎ記事にも同期への言及がある。 [執筆時のRaw](./raw/chatgpt-conversation-2026-12-25-qiita-review-excerpts-public.md)と重ねて数えない。
+- **関連Insight** [技術記事の執筆を通じたAI協働の再帰的改善](./insight-2026-12-25-writing-and-review.md)
+
+## Windowsでgit worktreeが「Filename too long」で失敗するときの対処 ― core.longpathsとsparse-checkoutの使い分け
+
+- **資料種別** Qiita記事（本人の技術検証と振り返り）
+- **公開日** 2026-12-25（日本時間）
+- **登録日** 2026-12-25
+- **参照先** [Qiita記事](https://qiita.com/mechamogera/items/ea24226af3f001ad6f86)
+- **概要** 最小構成で長いパスによる失敗を再現し、設定変更と一部だけを展開する方法を試した。元の環境の全要因は未確定。
+- **資料間の対応** 同じ執筆対話の4本目。執筆時の再現試験と、元の作業での回避を区別する。 [執筆時のRaw](./raw/chatgpt-conversation-2026-12-25-qiita-review-excerpts-public.md)と重ねて数えない。
+- **関連Insight** [技術記事の執筆を通じたAI協働の再帰的改善](./insight-2026-12-25-writing-and-review.md)

@@ -30,6 +30,7 @@
 - [レンジ蒸しを試して感じた手軽さ](./raw/gemini-conversation-2026-12-19-12-25-44-excerpts-public.md) —— Gemini・抜粋。実際に作った感想と次に使いたい場面
 - [餃子の食感と、蒸し焼きの水の量](./raw/gemini-conversation-2026-12-19-12-24-30-excerpts-public.md) —— Gemini・抜粋。AIの目安と本人が試した水量を比べる
 - [ふるさと納税の上限を聞き直す](./raw/gemini-conversation-2026-12-19-12-19-32-excerpts-public.md) —— Gemini・抜粋。提示した条件を踏まえた回答を求める
+- [自己紹介から資料の添付へ、Copilotの批評を受けて](./raw/copilot-conversation-undated-introduction-excerpts-public.md) —— Copilot・抜粋。リンクの取得に関する回答と添付後の反応（会話日時不明）
 
 ## 過去のChatGPT会話
 {: #past-chatgpt-conversations }
